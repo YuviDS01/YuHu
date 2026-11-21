@@ -1,0 +1,5 @@
+source,metric,count
+customers,duplicate rows,1
+customers,missing emails,1
+sales,duplicate sale IDs,1
+sales,missing quantities,1

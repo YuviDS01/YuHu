@@ -1,0 +1,13 @@
+Dataset 1,Dataset 2,Join Column,Relationship,Dataset 1 Match (%),Dataset 2 Match (%),Dataset 1 Unique Key,Dataset 2 Unique Key,Join Recommendation,Join Safety
+online_orders_clean,sales_clean,product_id,Many-to-Many,100.0,94.86,False,False,Avoid automatic join,High risk of row multiplication
+inventory_clean,products_clean,product_id,One-to-One,100.0,100.0,True,True,Candidate for validated join,Check business meaning and row coverage
+online_orders_clean,products_clean,product_id,Many-to-One,100.0,95.0,False,True,Candidate: many-to-one,Check unmatched keys and expected row count
+customers_clean,sales_clean,customer_id,One-to-Many,100.0,100.0,True,False,Candidate: one-to-many,Join direction matters; rows may increase
+inventory_clean,sales_clean,product_id,One-to-Many,100.0,100.0,True,False,Candidate: one-to-many,Join direction matters; rows may increase
+products_clean,sales_clean,product_id,One-to-Many,100.0,100.0,True,False,Candidate: one-to-many,Join direction matters; rows may increase
+inventory_clean,online_orders_clean,product_id,One-to-Many,95.0,100.0,True,False,Candidate: one-to-many,Join direction matters; rows may increase
+customers_clean,sales_targets_clean,region,Many-to-Many,100.0,100.0,False,False,Review manually,Not recommended as an automatic join key
+online_orders_clean,sales_clean,customer_id,Many-to-Many,100.0,48.61,False,False,Review manually,Low match coverage; investigate before joining
+online_orders_clean,sales_clean,order_date,Many-to-Many,100.0,39.99,False,False,Review manually,Low match coverage; investigate before joining
+online_orders_clean,sales_clean,sale_id,One-to-One,100.0,5.98,True,True,Review manually,Low match coverage; investigate before joining
+customers_clean,online_orders_clean,customer_id,One-to-Many,45.2,100.0,True,False,Review manually,Low match coverage; investigate before joining

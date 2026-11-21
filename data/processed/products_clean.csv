@@ -1,0 +1,101 @@
+product_id,product_name,category,unit_cost,selling_price
+2001,Product 1,Office Supplies,2450,6177
+2002,Product 2,Office Supplies,2399,3447
+2003,Product 3,Furniture,4602,6896
+2004,Product 4,Office Supplies,838,5377
+2005,Product 5,Electronics,1601,4626
+2006,Product 6,Office Supplies,986,6342
+2007,Product 7,Office Supplies,1296,3702
+2008,Product 8,Furniture,4544,5100
+2009,Product 9,Office Supplies,4709,2136
+2010,Product 10,Furniture,318,6749
+2011,Product 11,Electronics,3197,4438
+2012,Product 12,Office Supplies,1240,5517
+2013,Product 13,Electronics,1043,3333
+2014,Product 14,Electronics,1531,6094
+2015,Product 15,Furniture,1052,704
+2016,Product 16,Office Supplies,2501,975
+2017,Product 17,Furniture,4978,3648
+2018,Product 18,Furniture,2973,5180
+2019,Product 19,Electronics,3643,5702
+2020,Product 20,Electronics,2517,3192
+2021,Product 21,Electronics,168,4617
+2022,Product 22,Electronics,512,3961
+2023,Product 23,Office Supplies,1417,6738
+2024,Product 24,Office Supplies,1293,4647
+2025,Product 25,Office Supplies,4218,3034
+2026,Product 26,Electronics,4233,6794
+2027,Product 27,Electronics,4285,929
+2028,Product 28,Electronics,3224,6895
+2029,Product 29,Furniture,2825,1247
+2030,Product 30,Furniture,3280,2159
+2031,Product 31,Furniture,2093,5785
+2032,Product 32,Electronics,3383,5189
+2033,Product 33,Office Supplies,3992,6798
+2034,Product 34,Electronics,3838,5299
+2035,Product 35,Electronics,3107,4531
+2036,Product 36,Office Supplies,384,2556
+2037,Product 37,Office Supplies,3652,232
+2038,Product 38,Electronics,1896,1042
+2039,Product 39,Furniture,3743,2224
+2040,Product 40,Office Supplies,2743,478
+2041,Product 41,Office Supplies,4417,3655
+2042,Product 42,Office Supplies,1758,5485
+2043,Product 43,Furniture,4663,6750
+2044,Product 44,Furniture,4237,3529
+2045,Product 45,Office Supplies,1722,6150
+2046,Product 46,Electronics,2464,6901
+2047,Product 47,Electronics,2703,6046
+2048,Product 48,Furniture,3866,3361
+2049,Product 49,Office Supplies,3476,2411
+2050,Product 50,Electronics,4274,6849
+2051,Product 51,Furniture,1912,1844
+2052,Product 52,Furniture,2573,2998
+2053,Product 53,Furniture,2211,703
+2054,Product 54,Office Supplies,4556,5597
+2055,Product 55,Electronics,1594,4618
+2056,Product 56,Office Supplies,2976,776
+2057,Product 57,Furniture,688,1709
+2058,Product 58,Office Supplies,4266,3977
+2059,Product 59,Furniture,1982,3874
+2060,Product 60,Electronics,1768,5654
+2061,Product 61,Office Supplies,2956,2009
+2062,Product 62,Office Supplies,2544,6487
+2063,Product 63,Electronics,4255,3222
+2064,Product 64,Office Supplies,2703,5793
+2065,Product 65,Office Supplies,2633,1820
+2066,Product 66,Furniture,614,451
+2067,Product 67,Office Supplies,207,574
+2068,Product 68,Furniture,2052,2734
+2069,Product 69,Furniture,4991,6681
+2070,Product 70,Electronics,4594,531
+2071,Product 71,Office Supplies,3182,2709
+2072,Product 72,Electronics,3191,943
+2073,Product 73,Office Supplies,2018,6534
+2074,Product 74,Furniture,969,4792
+2075,Product 75,Furniture,141,5386
+2076,Product 76,Electronics,1760,5050
+2077,Product 77,Office Supplies,1650,4667
+2078,Product 78,Electronics,1038,5461
+2079,Product 79,Furniture,1369,255
+2080,Product 80,Office Supplies,221,6085
+2081,Product 81,Office Supplies,3079,5231
+2082,Product 82,Office Supplies,4644,5228
+2083,Product 83,Office Supplies,3484,2875
+2084,Product 84,Furniture,2296,5645
+2085,Product 85,Electronics,2159,2796
+2086,Product 86,Office Supplies,1606,532
+2087,Product 87,Office Supplies,797,6373
+2088,Product 88,Office Supplies,3032,1794
+2089,Product 89,Furniture,2875,892
+2090,Product 90,Electronics,135,4428
+2091,Product 91,Furniture,2136,1788
+2092,Product 92,Furniture,1462,6035
+2093,Product 93,Office Supplies,934,3217
+2094,Product 94,Furniture,3544,230
+2095,Product 95,Electronics,2676,6671
+2096,Product 96,Electronics,3205,3699
+2097,Product 97,Office Supplies,3596,1988
+2098,Product 98,Office Supplies,4910,4805
+2099,Product 99,Electronics,4033,3808
+2100,Product 100,Furniture,3139,401

@@ -1,0 +1,15 @@
+Dataset 1,Dataset 2,Common Column,Relationship,Common Unique Values,Dataset 1 Match (%),Dataset 2 Match (%),Dataset 1 Duplicate Rows,Dataset 2 Duplicate Rows,Dataset 1 Null Keys,Dataset 2 Null Keys,Key Type,Confidence,Join Safety
+customers_clean,sales_clean,customer_id,One-to-Many,500,100.0,100.0,0,4499,0,0,Possible Identifier,High,May expand rows from Dataset 1
+inventory_clean,products_clean,product_id,One-to-One,100,100.0,100.0,0,0,0,0,Possible Identifier,High,Potentially safe; verify key meaning
+inventory_clean,sales_clean,product_id,One-to-Many,100,100.0,100.0,0,4899,0,0,Possible Identifier,High,May expand rows from Dataset 1
+products_clean,sales_clean,product_id,One-to-Many,100,100.0,100.0,0,4899,0,0,Possible Identifier,High,May expand rows from Dataset 1
+inventory_clean,online_orders_clean,product_id,One-to-Many,95,95.0,100.0,0,204,0,0,Possible Identifier,High,May expand rows from Dataset 1
+online_orders_clean,products_clean,product_id,Many-to-One,95,100.0,95.0,204,0,0,0,Possible Identifier,High,Generally safer; validate left-side keys
+online_orders_clean,sales_clean,product_id,Many-to-Many,95,100.0,94.86,204,4899,0,0,Possible Identifier,High,Risk: join may multiply rows
+online_orders_clean,sales_clean,sale_id,One-to-One,299,100.0,5.98,0,0,0,0,Possible Identifier,Low,Potentially safe; verify key meaning
+online_orders_clean,sales_clean,order_date,Many-to-Many,237,100.0,39.99,62,4332,0,0,Shared Attribute,Low,Risk: join may multiply rows
+customers_clean,online_orders_clean,customer_id,One-to-Many,226,45.2,100.0,0,73,0,0,Possible Identifier,Low,May expand rows from Dataset 1
+online_orders_clean,sales_clean,customer_id,Many-to-Many,226,100.0,48.61,73,4499,0,0,Possible Identifier,Low,Risk: join may multiply rows
+online_orders_clean,sales_clean,quantity,Many-to-Many,0,0.0,0.0,289,4989,0,0,Shared Attribute,Low,Risk: join may multiply rows
+online_orders_clean,sales_clean,unit_price,Many-to-Many,0,0.0,0.0,204,4899,0,0,Shared Attribute,Low,Risk: join may multiply rows
+customers_clean,sales_targets_clean,region,Many-to-Many,4,100.0,100.0,496,84,0,0,Shared Attribute,Medium,Risk: join may multiply rows

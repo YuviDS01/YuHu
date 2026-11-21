@@ -1,0 +1,3902 @@
+[
+  {
+    "order_id": 50001,
+    "order_date": "2026-05-24",
+    "customer_id": 1169,
+    "product_id": 2099,
+    "quantity": 6,
+    "unit_price": 3808.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50004,
+    "order_date": "2026-08-23",
+    "customer_id": 1300,
+    "product_id": 2045,
+    "quantity": null,
+    "unit_price": 6150.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50007,
+    "order_date": "2025-06-20",
+    "customer_id": 1404,
+    "product_id": 2019,
+    "quantity": 6,
+    "unit_price": 5702.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50009,
+    "order_date": "2025-10-05",
+    "customer_id": 1198,
+    "product_id": 2037,
+    "quantity": 3,
+    "unit_price": 232.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50010,
+    "order_date": "2026-07-25",
+    "customer_id": 1094,
+    "product_id": 2029,
+    "quantity": 7,
+    "unit_price": 1247.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50018,
+    "order_date": "2026-01-30",
+    "customer_id": 1459,
+    "product_id": 2014,
+    "quantity": 3,
+    "unit_price": 6094.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50020,
+    "order_date": "2025-09-23",
+    "customer_id": 1157,
+    "product_id": 2075,
+    "quantity": 4,
+    "unit_price": 5386.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50021,
+    "order_date": "2025-03-18",
+    "customer_id": 1389,
+    "product_id": 2075,
+    "quantity": 7,
+    "unit_price": 5386.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50023,
+    "order_date": "2026-01-03",
+    "customer_id": 1061,
+    "product_id": 2053,
+    "quantity": 6,
+    "unit_price": 703.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50025,
+    "order_date": "2026-08-03",
+    "customer_id": 1472,
+    "product_id": 2030,
+    "quantity": 2,
+    "unit_price": 2159.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50029,
+    "order_date": "2026-03-28",
+    "customer_id": 1039,
+    "product_id": 2005,
+    "quantity": 10,
+    "unit_price": 4626.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50032,
+    "order_date": "2026-04-26",
+    "customer_id": 1346,
+    "product_id": 2070,
+    "quantity": 7,
+    "unit_price": 531.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50033,
+    "order_date": "2025-10-12",
+    "customer_id": 1116,
+    "product_id": 2095,
+    "quantity": 8,
+    "unit_price": 6671.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50039,
+    "order_date": "2026-06-03",
+    "customer_id": 1402,
+    "product_id": 2070,
+    "quantity": 2,
+    "unit_price": 531.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50049,
+    "order_date": "2026-05-07",
+    "customer_id": 1239,
+    "product_id": 2023,
+    "quantity": 2,
+    "unit_price": 6738.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50052,
+    "order_date": "2025-09-20",
+    "customer_id": 1021,
+    "product_id": 2091,
+    "quantity": 9,
+    "unit_price": 1788.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50054,
+    "order_date": "2026-09-05",
+    "customer_id": 1434,
+    "product_id": 2017,
+    "quantity": 7,
+    "unit_price": 3648.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50057,
+    "order_date": "2025-08-19",
+    "customer_id": 1349,
+    "product_id": 2029,
+    "quantity": 8,
+    "unit_price": 1247.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50059,
+    "order_date": "2025-03-10",
+    "customer_id": 1019,
+    "product_id": 2039,
+    "quantity": 3,
+    "unit_price": 2224.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50060,
+    "order_date": "2025-09-02",
+    "customer_id": 1254,
+    "product_id": 2038,
+    "quantity": 4,
+    "unit_price": 1042.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50062,
+    "order_date": "2025-02-14",
+    "customer_id": 1469,
+    "product_id": 2087,
+    "quantity": 3,
+    "unit_price": 6373.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50063,
+    "order_date": "2025-08-23",
+    "customer_id": 1380,
+    "product_id": 2053,
+    "quantity": 10,
+    "unit_price": 703.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50065,
+    "order_date": "2026-01-07",
+    "customer_id": 1408,
+    "product_id": 2087,
+    "quantity": 9,
+    "unit_price": 6373.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50071,
+    "order_date": "2026-08-13",
+    "customer_id": 1496,
+    "product_id": 2084,
+    "quantity": 2,
+    "unit_price": 5645.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50072,
+    "order_date": "2025-08-18",
+    "customer_id": 1041,
+    "product_id": 2002,
+    "quantity": 10,
+    "unit_price": 3447.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50078,
+    "order_date": "2026-05-19",
+    "customer_id": 1072,
+    "product_id": 2077,
+    "quantity": 7,
+    "unit_price": 4667.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50083,
+    "order_date": "2025-08-20",
+    "customer_id": 1304,
+    "product_id": 2009,
+    "quantity": 10,
+    "unit_price": 2136.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50084,
+    "order_date": "2026-08-24",
+    "customer_id": 1014,
+    "product_id": 2011,
+    "quantity": 9,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50091,
+    "order_date": "2025-07-24",
+    "customer_id": 1380,
+    "product_id": 2001,
+    "quantity": 2,
+    "unit_price": 6177.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50093,
+    "order_date": "2026-10-21",
+    "customer_id": 1129,
+    "product_id": 2018,
+    "quantity": 8,
+    "unit_price": 5180.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50094,
+    "order_date": "2026-05-12",
+    "customer_id": 1278,
+    "product_id": 2013,
+    "quantity": 7,
+    "unit_price": 3333.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50096,
+    "order_date": "2026-01-31",
+    "customer_id": 1048,
+    "product_id": 2091,
+    "quantity": 3,
+    "unit_price": 1788.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50097,
+    "order_date": "2026-02-19",
+    "customer_id": 1283,
+    "product_id": 2067,
+    "quantity": 5,
+    "unit_price": 574.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50104,
+    "order_date": "2025-08-04",
+    "customer_id": 1462,
+    "product_id": 2010,
+    "quantity": 10,
+    "unit_price": 6749.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50107,
+    "order_date": "2025-08-21",
+    "customer_id": 1371,
+    "product_id": 2096,
+    "quantity": 8,
+    "unit_price": 3699.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50112,
+    "order_date": "2026-01-11",
+    "customer_id": 1209,
+    "product_id": 2042,
+    "quantity": 4,
+    "unit_price": 5485.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50113,
+    "order_date": "2025-06-17",
+    "customer_id": 1043,
+    "product_id": 2081,
+    "quantity": 8,
+    "unit_price": 5231.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50116,
+    "order_date": "2026-06-09",
+    "customer_id": 1032,
+    "product_id": 2084,
+    "quantity": 4,
+    "unit_price": 5645.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50117,
+    "order_date": "2026-03-01",
+    "customer_id": 1106,
+    "product_id": 2078,
+    "quantity": 9,
+    "unit_price": 5461.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50118,
+    "order_date": "2025-10-21",
+    "customer_id": 1055,
+    "product_id": 2006,
+    "quantity": 7,
+    "unit_price": 6342.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50119,
+    "order_date": "2026-07-30",
+    "customer_id": 1491,
+    "product_id": 2063,
+    "quantity": 3,
+    "unit_price": 3222.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50124,
+    "order_date": "2026-03-28",
+    "customer_id": 1351,
+    "product_id": 2056,
+    "quantity": 10,
+    "unit_price": 776.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50125,
+    "order_date": "2025-06-21",
+    "customer_id": 1486,
+    "product_id": 2033,
+    "quantity": 8,
+    "unit_price": 6798.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50126,
+    "order_date": "2026-06-29",
+    "customer_id": 1396,
+    "product_id": 2099,
+    "quantity": 7,
+    "unit_price": 3808.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50129,
+    "order_date": "2025-06-28",
+    "customer_id": 1337,
+    "product_id": 2065,
+    "quantity": 3,
+    "unit_price": 1820.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50130,
+    "order_date": "2026-06-11",
+    "customer_id": 1074,
+    "product_id": 2011,
+    "quantity": 3,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50134,
+    "order_date": "2026-01-12",
+    "customer_id": 1178,
+    "product_id": 2083,
+    "quantity": 9,
+    "unit_price": 2875.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50135,
+    "order_date": "2025-08-02",
+    "customer_id": 1306,
+    "product_id": 2023,
+    "quantity": 2,
+    "unit_price": 6738.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50139,
+    "order_date": "2025-08-02",
+    "customer_id": 1038,
+    "product_id": 2098,
+    "quantity": 8,
+    "unit_price": 4805.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50140,
+    "order_date": "2026-10-02",
+    "customer_id": 1166,
+    "product_id": 2011,
+    "quantity": 9,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50143,
+    "order_date": "2026-09-18",
+    "customer_id": 1270,
+    "product_id": 2034,
+    "quantity": 10,
+    "unit_price": 5299.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50149,
+    "order_date": "2026-05-10",
+    "customer_id": 1095,
+    "product_id": 2100,
+    "quantity": 3,
+    "unit_price": 401.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50151,
+    "order_date": "2025-07-16",
+    "customer_id": 1395,
+    "product_id": 2078,
+    "quantity": 5,
+    "unit_price": 5461.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50156,
+    "order_date": "2025-02-13",
+    "customer_id": 1098,
+    "product_id": 2033,
+    "quantity": 2,
+    "unit_price": 6798.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50161,
+    "order_date": "2026-06-13",
+    "customer_id": 1085,
+    "product_id": 2016,
+    "quantity": 2,
+    "unit_price": 975.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50162,
+    "order_date": "2025-07-29",
+    "customer_id": 1220,
+    "product_id": 2028,
+    "quantity": 3,
+    "unit_price": 6895.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50163,
+    "order_date": "2025-02-01",
+    "customer_id": 1119,
+    "product_id": 2060,
+    "quantity": 6,
+    "unit_price": 5654.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50169,
+    "order_date": "2026-06-05",
+    "customer_id": 1258,
+    "product_id": 2076,
+    "quantity": 10,
+    "unit_price": 5050.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50171,
+    "order_date": "2026-08-24",
+    "customer_id": 1008,
+    "product_id": 2049,
+    "quantity": 1,
+    "unit_price": 2411.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50172,
+    "order_date": "2026-04-13",
+    "customer_id": 1067,
+    "product_id": 2096,
+    "quantity": 2,
+    "unit_price": 3699.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50173,
+    "order_date": "2025-10-28",
+    "customer_id": 1225,
+    "product_id": 2091,
+    "quantity": 10,
+    "unit_price": 1788.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50174,
+    "order_date": "2025-05-19",
+    "customer_id": 1478,
+    "product_id": 2062,
+    "quantity": 10,
+    "unit_price": 6487.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50176,
+    "order_date": "2025-07-22",
+    "customer_id": 1143,
+    "product_id": 2067,
+    "quantity": 6,
+    "unit_price": 574.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50179,
+    "order_date": "2025-06-04",
+    "customer_id": 1359,
+    "product_id": 2017,
+    "quantity": 8,
+    "unit_price": 3648.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50180,
+    "order_date": "2025-10-06",
+    "customer_id": 1162,
+    "product_id": 2039,
+    "quantity": 4,
+    "unit_price": 2224.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50181,
+    "order_date": "2025-04-12",
+    "customer_id": 1329,
+    "product_id": 2024,
+    "quantity": 9,
+    "unit_price": 4647.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50185,
+    "order_date": "2025-10-05",
+    "customer_id": 1357,
+    "product_id": 2087,
+    "quantity": 2,
+    "unit_price": 6373.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50187,
+    "order_date": "2025-04-19",
+    "customer_id": 1394,
+    "product_id": 2031,
+    "quantity": 3,
+    "unit_price": 5785.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50192,
+    "order_date": "2025-11-24",
+    "customer_id": 1279,
+    "product_id": 2007,
+    "quantity": 2,
+    "unit_price": 3702.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50194,
+    "order_date": "2025-08-11",
+    "customer_id": 1173,
+    "product_id": 2019,
+    "quantity": 2,
+    "unit_price": 5702.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50198,
+    "order_date": "2026-06-07",
+    "customer_id": 1440,
+    "product_id": 2097,
+    "quantity": 4,
+    "unit_price": 1988.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50199,
+    "order_date": "2025-11-09",
+    "customer_id": 1151,
+    "product_id": 2005,
+    "quantity": 1,
+    "unit_price": 4626.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50207,
+    "order_date": "2026-09-04",
+    "customer_id": 1475,
+    "product_id": 2034,
+    "quantity": 7,
+    "unit_price": 5299.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50210,
+    "order_date": "2026-04-03",
+    "customer_id": 1019,
+    "product_id": 2009,
+    "quantity": 7,
+    "unit_price": 2136.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50211,
+    "order_date": "2025-08-12",
+    "customer_id": 1138,
+    "product_id": 2033,
+    "quantity": 8,
+    "unit_price": 6798.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50212,
+    "order_date": "2025-06-02",
+    "customer_id": 1403,
+    "product_id": 2061,
+    "quantity": 3,
+    "unit_price": 2009.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50213,
+    "order_date": "2026-05-13",
+    "customer_id": 1044,
+    "product_id": 2023,
+    "quantity": 6,
+    "unit_price": 6738.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50216,
+    "order_date": "2026-09-15",
+    "customer_id": 1155,
+    "product_id": 2050,
+    "quantity": 3,
+    "unit_price": 6849.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50221,
+    "order_date": "2026-08-01",
+    "customer_id": 1003,
+    "product_id": 2069,
+    "quantity": 6,
+    "unit_price": 6681.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50225,
+    "order_date": "2026-02-08",
+    "customer_id": 1149,
+    "product_id": 2035,
+    "quantity": 8,
+    "unit_price": 4531.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50230,
+    "order_date": "2026-09-07",
+    "customer_id": 1170,
+    "product_id": 2047,
+    "quantity": 7,
+    "unit_price": 6046.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50233,
+    "order_date": "2026-09-17",
+    "customer_id": 1250,
+    "product_id": 2095,
+    "quantity": 7,
+    "unit_price": 6671.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50235,
+    "order_date": "2026-07-01",
+    "customer_id": 1490,
+    "product_id": 2084,
+    "quantity": 10,
+    "unit_price": 5645.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50236,
+    "order_date": "2025-01-21",
+    "customer_id": 1382,
+    "product_id": 2062,
+    "quantity": 2,
+    "unit_price": 6487.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50237,
+    "order_date": "2025-04-13",
+    "customer_id": 1173,
+    "product_id": 2065,
+    "quantity": 7,
+    "unit_price": 1820.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50243,
+    "order_date": "2025-03-01",
+    "customer_id": 1157,
+    "product_id": 2016,
+    "quantity": 4,
+    "unit_price": 975.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50246,
+    "order_date": "2026-01-30",
+    "customer_id": 1321,
+    "product_id": 2025,
+    "quantity": 10,
+    "unit_price": 3034.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50248,
+    "order_date": "2026-07-23",
+    "customer_id": 1355,
+    "product_id": 2053,
+    "quantity": 8,
+    "unit_price": 703.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50252,
+    "order_date": "2026-07-25",
+    "customer_id": 1410,
+    "product_id": 2004,
+    "quantity": 4,
+    "unit_price": 5377.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50256,
+    "order_date": "2025-04-19",
+    "customer_id": 1267,
+    "product_id": 2055,
+    "quantity": 8,
+    "unit_price": 4618.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50257,
+    "order_date": "2026-08-23",
+    "customer_id": 1072,
+    "product_id": 2037,
+    "quantity": 8,
+    "unit_price": 232.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50260,
+    "order_date": "2026-07-27",
+    "customer_id": 1053,
+    "product_id": 2009,
+    "quantity": 4,
+    "unit_price": 2136.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50262,
+    "order_date": "2025-06-20",
+    "customer_id": 1333,
+    "product_id": 2100,
+    "quantity": 5,
+    "unit_price": 401.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50264,
+    "order_date": "2026-09-07",
+    "customer_id": 1017,
+    "product_id": 2100,
+    "quantity": 6,
+    "unit_price": 401.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50265,
+    "order_date": "2026-01-08",
+    "customer_id": 1018,
+    "product_id": 2019,
+    "quantity": 5,
+    "unit_price": 5702.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50271,
+    "order_date": "2025-02-23",
+    "customer_id": 1420,
+    "product_id": 2010,
+    "quantity": 7,
+    "unit_price": 6749.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50286,
+    "order_date": "2025-08-01",
+    "customer_id": 1290,
+    "product_id": 2014,
+    "quantity": 5,
+    "unit_price": 6094.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50291,
+    "order_date": "2026-05-08",
+    "customer_id": 1006,
+    "product_id": 2011,
+    "quantity": 8,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50292,
+    "order_date": "2025-08-20",
+    "customer_id": 1484,
+    "product_id": 2063,
+    "quantity": 5,
+    "unit_price": 3222.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50299,
+    "order_date": "2026-07-20",
+    "customer_id": 1067,
+    "product_id": 2058,
+    "quantity": 2,
+    "unit_price": 3977.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50306,
+    "order_date": "2026-08-19",
+    "customer_id": 1128,
+    "product_id": 2077,
+    "quantity": 3,
+    "unit_price": 4667.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50309,
+    "order_date": "2025-06-08",
+    "customer_id": 1043,
+    "product_id": 2062,
+    "quantity": 8,
+    "unit_price": 6487.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50310,
+    "order_date": "2025-03-26",
+    "customer_id": 1360,
+    "product_id": 2051,
+    "quantity": 8,
+    "unit_price": 1844.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50311,
+    "order_date": "2026-06-04",
+    "customer_id": 1168,
+    "product_id": 2034,
+    "quantity": 9,
+    "unit_price": 5299.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50312,
+    "order_date": "2025-04-07",
+    "customer_id": 1024,
+    "product_id": 2073,
+    "quantity": 2,
+    "unit_price": 6534.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50315,
+    "order_date": "2025-02-10",
+    "customer_id": 1103,
+    "product_id": 2078,
+    "quantity": 5,
+    "unit_price": 5461.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50317,
+    "order_date": "2026-06-16",
+    "customer_id": 1236,
+    "product_id": 2037,
+    "quantity": 7,
+    "unit_price": 232.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50319,
+    "order_date": "2025-03-23",
+    "customer_id": 1161,
+    "product_id": 2034,
+    "quantity": 2,
+    "unit_price": 5299.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50321,
+    "order_date": "2025-06-27",
+    "customer_id": 1059,
+    "product_id": 2082,
+    "quantity": 9,
+    "unit_price": 5228.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50322,
+    "order_date": "2025-01-03",
+    "customer_id": 1467,
+    "product_id": 2052,
+    "quantity": 9,
+    "unit_price": 2998.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50323,
+    "order_date": "2026-09-11",
+    "customer_id": 1403,
+    "product_id": 2078,
+    "quantity": 3,
+    "unit_price": 5461.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50324,
+    "order_date": "2025-01-12",
+    "customer_id": 1469,
+    "product_id": 2008,
+    "quantity": 4,
+    "unit_price": 5100.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50329,
+    "order_date": "2025-09-17",
+    "customer_id": 1219,
+    "product_id": 2050,
+    "quantity": 10,
+    "unit_price": 6849.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50331,
+    "order_date": "2026-01-19",
+    "customer_id": 1243,
+    "product_id": 2061,
+    "quantity": 6,
+    "unit_price": 2009.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50333,
+    "order_date": "2025-03-02",
+    "customer_id": 1097,
+    "product_id": 2025,
+    "quantity": 4,
+    "unit_price": 3034.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50340,
+    "order_date": "2025-07-02",
+    "customer_id": 1156,
+    "product_id": 2042,
+    "quantity": 5,
+    "unit_price": 5485.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50347,
+    "order_date": "2025-08-18",
+    "customer_id": 1071,
+    "product_id": 2012,
+    "quantity": 8,
+    "unit_price": 5517.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50348,
+    "order_date": "2026-03-20",
+    "customer_id": 1401,
+    "product_id": 2018,
+    "quantity": 10,
+    "unit_price": 5180.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50352,
+    "order_date": "2025-01-13",
+    "customer_id": 1424,
+    "product_id": 2016,
+    "quantity": 3,
+    "unit_price": 975.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50353,
+    "order_date": "2025-02-04",
+    "customer_id": 1466,
+    "product_id": 2048,
+    "quantity": 9,
+    "unit_price": 3361.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50356,
+    "order_date": "2025-06-04",
+    "customer_id": 1425,
+    "product_id": 2025,
+    "quantity": 6,
+    "unit_price": 3034.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50358,
+    "order_date": "2026-08-08",
+    "customer_id": 1254,
+    "product_id": 2053,
+    "quantity": 9,
+    "unit_price": 703.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50360,
+    "order_date": "2025-06-19",
+    "customer_id": 1112,
+    "product_id": 2080,
+    "quantity": 5,
+    "unit_price": 6085.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50363,
+    "order_date": "2025-05-04",
+    "customer_id": 1242,
+    "product_id": 2089,
+    "quantity": 1,
+    "unit_price": 892.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50369,
+    "order_date": "2025-12-23",
+    "customer_id": 1226,
+    "product_id": 2063,
+    "quantity": 2,
+    "unit_price": 3222.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50374,
+    "order_date": "2026-05-23",
+    "customer_id": 1263,
+    "product_id": 2088,
+    "quantity": 9,
+    "unit_price": 1794.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50383,
+    "order_date": "2025-01-24",
+    "customer_id": 1371,
+    "product_id": 2094,
+    "quantity": 3,
+    "unit_price": 230.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50384,
+    "order_date": "2026-06-17",
+    "customer_id": 1411,
+    "product_id": 2034,
+    "quantity": 6,
+    "unit_price": 5299.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50391,
+    "order_date": "2026-06-01",
+    "customer_id": 1226,
+    "product_id": 2011,
+    "quantity": 3,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50395,
+    "order_date": "2025-04-18",
+    "customer_id": 1069,
+    "product_id": 2088,
+    "quantity": 8,
+    "unit_price": 1794.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50399,
+    "order_date": "2025-08-29",
+    "customer_id": 1165,
+    "product_id": 2097,
+    "quantity": 1,
+    "unit_price": 1988.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50400,
+    "order_date": "2026-10-06",
+    "customer_id": 1197,
+    "product_id": 2079,
+    "quantity": 1,
+    "unit_price": 255.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50402,
+    "order_date": "2025-04-30",
+    "customer_id": 1017,
+    "product_id": 2100,
+    "quantity": 10,
+    "unit_price": 401.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50404,
+    "order_date": "2025-05-14",
+    "customer_id": 1059,
+    "product_id": 2087,
+    "quantity": 9,
+    "unit_price": 6373.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50406,
+    "order_date": "2026-07-29",
+    "customer_id": 1020,
+    "product_id": 2003,
+    "quantity": 9,
+    "unit_price": 6896.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50409,
+    "order_date": "2025-06-13",
+    "customer_id": 1101,
+    "product_id": 2043,
+    "quantity": 6,
+    "unit_price": 6750.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50414,
+    "order_date": "2026-05-06",
+    "customer_id": 1281,
+    "product_id": 2059,
+    "quantity": 7,
+    "unit_price": 3874.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50420,
+    "order_date": "2025-12-12",
+    "customer_id": 1334,
+    "product_id": 2026,
+    "quantity": 2,
+    "unit_price": 6794.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50421,
+    "order_date": "2025-03-01",
+    "customer_id": 1431,
+    "product_id": 2048,
+    "quantity": 9,
+    "unit_price": 3361.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50422,
+    "order_date": "2026-05-12",
+    "customer_id": 1160,
+    "product_id": 2061,
+    "quantity": 2,
+    "unit_price": 2009.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50423,
+    "order_date": "2026-03-13",
+    "customer_id": 1090,
+    "product_id": 2058,
+    "quantity": 8,
+    "unit_price": 3977.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50429,
+    "order_date": "2025-10-25",
+    "customer_id": 1063,
+    "product_id": 2100,
+    "quantity": 4,
+    "unit_price": 401.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50430,
+    "order_date": "2025-03-11",
+    "customer_id": 1158,
+    "product_id": 2068,
+    "quantity": 6,
+    "unit_price": 2734.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50441,
+    "order_date": "2025-10-16",
+    "customer_id": 1002,
+    "product_id": 2061,
+    "quantity": 4,
+    "unit_price": 2009.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50442,
+    "order_date": "2026-05-13",
+    "customer_id": 1447,
+    "product_id": 2064,
+    "quantity": 5,
+    "unit_price": 5793.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50445,
+    "order_date": "2025-05-21",
+    "customer_id": 1434,
+    "product_id": 2058,
+    "quantity": 3,
+    "unit_price": 3977.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50447,
+    "order_date": "2026-10-23",
+    "customer_id": 1007,
+    "product_id": 2048,
+    "quantity": 9,
+    "unit_price": 3361.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50449,
+    "order_date": "2026-06-23",
+    "customer_id": 1182,
+    "product_id": 2008,
+    "quantity": 3,
+    "unit_price": 5100.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50452,
+    "order_date": "2026-08-17",
+    "customer_id": 1213,
+    "product_id": 2048,
+    "quantity": 6,
+    "unit_price": 3361.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50456,
+    "order_date": "2025-08-02",
+    "customer_id": 1458,
+    "product_id": 2018,
+    "quantity": 9,
+    "unit_price": 5180.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50458,
+    "order_date": "2026-02-12",
+    "customer_id": 1228,
+    "product_id": 2072,
+    "quantity": 5,
+    "unit_price": 943.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50469,
+    "order_date": "2025-02-15",
+    "customer_id": 1259,
+    "product_id": 2036,
+    "quantity": 6,
+    "unit_price": 2556.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50474,
+    "order_date": "2025-09-21",
+    "customer_id": 1275,
+    "product_id": 2027,
+    "quantity": 10,
+    "unit_price": 929.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50478,
+    "order_date": "2025-04-19",
+    "customer_id": 1220,
+    "product_id": 2085,
+    "quantity": 5,
+    "unit_price": 2796.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50488,
+    "order_date": "2025-03-08",
+    "customer_id": 1015,
+    "product_id": 2085,
+    "quantity": 8,
+    "unit_price": 2796.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50493,
+    "order_date": "2025-08-19",
+    "customer_id": 1426,
+    "product_id": 2030,
+    "quantity": 7,
+    "unit_price": 2159.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50497,
+    "order_date": "2026-10-15",
+    "customer_id": 1039,
+    "product_id": 2045,
+    "quantity": 9,
+    "unit_price": 6150.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50503,
+    "order_date": "2025-11-01",
+    "customer_id": 1264,
+    "product_id": 2055,
+    "quantity": 7,
+    "unit_price": 4618.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50506,
+    "order_date": "2025-01-31",
+    "customer_id": 1262,
+    "product_id": 2014,
+    "quantity": 6,
+    "unit_price": 6094.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50507,
+    "order_date": "2025-01-06",
+    "customer_id": 1249,
+    "product_id": 2079,
+    "quantity": 6,
+    "unit_price": 255.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50508,
+    "order_date": "2025-11-19",
+    "customer_id": 1454,
+    "product_id": 2080,
+    "quantity": 9,
+    "unit_price": 6085.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50515,
+    "order_date": "2026-08-15",
+    "customer_id": 1185,
+    "product_id": 2014,
+    "quantity": 3,
+    "unit_price": 6094.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50523,
+    "order_date": "2025-07-21",
+    "customer_id": 1499,
+    "product_id": 2057,
+    "quantity": 2,
+    "unit_price": 1709.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50524,
+    "order_date": "2026-08-10",
+    "customer_id": 1067,
+    "product_id": 2011,
+    "quantity": 6,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50526,
+    "order_date": "2026-08-27",
+    "customer_id": 1256,
+    "product_id": 2053,
+    "quantity": 7,
+    "unit_price": 703.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50528,
+    "order_date": "2026-10-21",
+    "customer_id": 1028,
+    "product_id": 2028,
+    "quantity": 3,
+    "unit_price": 6895.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50534,
+    "order_date": "2025-02-18",
+    "customer_id": 1311,
+    "product_id": 2080,
+    "quantity": 10,
+    "unit_price": 6085.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50535,
+    "order_date": "2025-10-02",
+    "customer_id": 1033,
+    "product_id": 2089,
+    "quantity": 10,
+    "unit_price": 892.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50536,
+    "order_date": "2025-04-03",
+    "customer_id": 1394,
+    "product_id": 2078,
+    "quantity": 9,
+    "unit_price": 5461.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50542,
+    "order_date": "2025-03-06",
+    "customer_id": 1431,
+    "product_id": 2047,
+    "quantity": 3,
+    "unit_price": 6046.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50544,
+    "order_date": "2026-07-20",
+    "customer_id": 1172,
+    "product_id": 2001,
+    "quantity": 9,
+    "unit_price": 6177.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50547,
+    "order_date": "2025-09-27",
+    "customer_id": 1055,
+    "product_id": 2083,
+    "quantity": 7,
+    "unit_price": 2875.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50548,
+    "order_date": "2025-12-29",
+    "customer_id": 1202,
+    "product_id": 2031,
+    "quantity": 10,
+    "unit_price": 5785.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50551,
+    "order_date": "2025-02-24",
+    "customer_id": 1177,
+    "product_id": 2048,
+    "quantity": 4,
+    "unit_price": 3361.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50553,
+    "order_date": "2025-10-31",
+    "customer_id": 1339,
+    "product_id": 2051,
+    "quantity": 6,
+    "unit_price": 1844.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50554,
+    "order_date": "2025-04-18",
+    "customer_id": 1044,
+    "product_id": 2082,
+    "quantity": 8,
+    "unit_price": 5228.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50555,
+    "order_date": "2025-03-13",
+    "customer_id": 1437,
+    "product_id": 2073,
+    "quantity": 6,
+    "unit_price": 6534.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50560,
+    "order_date": "2026-05-07",
+    "customer_id": 1411,
+    "product_id": 2005,
+    "quantity": 6,
+    "unit_price": 4626.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50563,
+    "order_date": "2026-07-22",
+    "customer_id": 1090,
+    "product_id": 2065,
+    "quantity": 3,
+    "unit_price": 1820.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50565,
+    "order_date": "2026-07-13",
+    "customer_id": 1451,
+    "product_id": 2086,
+    "quantity": 5,
+    "unit_price": 532.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50568,
+    "order_date": "2026-05-24",
+    "customer_id": 1124,
+    "product_id": 2025,
+    "quantity": 7,
+    "unit_price": 3034.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50570,
+    "order_date": "2026-06-01",
+    "customer_id": 1038,
+    "product_id": 2027,
+    "quantity": 8,
+    "unit_price": 929.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50575,
+    "order_date": "2025-10-01",
+    "customer_id": 1222,
+    "product_id": 2057,
+    "quantity": 4,
+    "unit_price": 1709.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50576,
+    "order_date": "2025-03-22",
+    "customer_id": 1162,
+    "product_id": 2040,
+    "quantity": 8,
+    "unit_price": 478.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50578,
+    "order_date": "2026-08-23",
+    "customer_id": 1004,
+    "product_id": 2066,
+    "quantity": 10,
+    "unit_price": 451.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50582,
+    "order_date": "2025-06-26",
+    "customer_id": 1133,
+    "product_id": 2070,
+    "quantity": 8,
+    "unit_price": 531.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50586,
+    "order_date": "2025-05-01",
+    "customer_id": 1021,
+    "product_id": 2015,
+    "quantity": 4,
+    "unit_price": 704.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50587,
+    "order_date": "2026-03-12",
+    "customer_id": 1441,
+    "product_id": 2038,
+    "quantity": 5,
+    "unit_price": 1042.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50588,
+    "order_date": "2025-10-04",
+    "customer_id": 1183,
+    "product_id": 2082,
+    "quantity": 5,
+    "unit_price": 5228.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50589,
+    "order_date": "2025-02-11",
+    "customer_id": 1051,
+    "product_id": 2090,
+    "quantity": 10,
+    "unit_price": 4428.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50593,
+    "order_date": "2026-08-12",
+    "customer_id": 1011,
+    "product_id": 2017,
+    "quantity": 2,
+    "unit_price": 3648.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50595,
+    "order_date": "2025-03-31",
+    "customer_id": 1350,
+    "product_id": 2054,
+    "quantity": 7,
+    "unit_price": 5597.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50597,
+    "order_date": "2026-01-20",
+    "customer_id": 1132,
+    "product_id": 2054,
+    "quantity": 3,
+    "unit_price": 5597.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50598,
+    "order_date": "2026-08-09",
+    "customer_id": 1165,
+    "product_id": 2037,
+    "quantity": 2,
+    "unit_price": 232.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50602,
+    "order_date": "2025-12-22",
+    "customer_id": 1346,
+    "product_id": 2035,
+    "quantity": 10,
+    "unit_price": 4531.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50606,
+    "order_date": "2025-06-13",
+    "customer_id": 1001,
+    "product_id": 2046,
+    "quantity": 2,
+    "unit_price": 6901.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50607,
+    "order_date": "2025-07-18",
+    "customer_id": 1016,
+    "product_id": 2084,
+    "quantity": 3,
+    "unit_price": 5645.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50615,
+    "order_date": "2025-08-08",
+    "customer_id": 1100,
+    "product_id": 2009,
+    "quantity": 3,
+    "unit_price": 2136.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50616,
+    "order_date": "2025-12-13",
+    "customer_id": 1452,
+    "product_id": 2008,
+    "quantity": 9,
+    "unit_price": 5100.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50618,
+    "order_date": "2025-11-25",
+    "customer_id": 1011,
+    "product_id": 2067,
+    "quantity": 7,
+    "unit_price": 574.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50619,
+    "order_date": "2025-10-30",
+    "customer_id": 1040,
+    "product_id": 2032,
+    "quantity": 8,
+    "unit_price": 5189.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50621,
+    "order_date": "2025-09-21",
+    "customer_id": 1129,
+    "product_id": 2087,
+    "quantity": 1,
+    "unit_price": 6373.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50630,
+    "order_date": "2026-09-30",
+    "customer_id": 1376,
+    "product_id": 2070,
+    "quantity": 7,
+    "unit_price": 531.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50633,
+    "order_date": "2026-07-13",
+    "customer_id": 1036,
+    "product_id": 2008,
+    "quantity": 1,
+    "unit_price": 5100.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50634,
+    "order_date": "2026-09-30",
+    "customer_id": 1310,
+    "product_id": 2078,
+    "quantity": 4,
+    "unit_price": 5461.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50635,
+    "order_date": "2025-04-09",
+    "customer_id": 1195,
+    "product_id": 2014,
+    "quantity": 1,
+    "unit_price": 6094.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50638,
+    "order_date": "2026-01-06",
+    "customer_id": 1156,
+    "product_id": 2063,
+    "quantity": 6,
+    "unit_price": 3222.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50639,
+    "order_date": "2026-10-05",
+    "customer_id": 1397,
+    "product_id": 2061,
+    "quantity": 8,
+    "unit_price": 2009.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50640,
+    "order_date": "2025-05-19",
+    "customer_id": 1484,
+    "product_id": 2080,
+    "quantity": 4,
+    "unit_price": 6085.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50642,
+    "order_date": "2025-06-19",
+    "customer_id": 1220,
+    "product_id": 2039,
+    "quantity": 5,
+    "unit_price": 2224.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50648,
+    "order_date": "2026-09-06",
+    "customer_id": 1205,
+    "product_id": 2100,
+    "quantity": 1,
+    "unit_price": 401.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50649,
+    "order_date": "2025-01-02",
+    "customer_id": 1188,
+    "product_id": 2018,
+    "quantity": 2,
+    "unit_price": 5180.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50650,
+    "order_date": "2025-08-04",
+    "customer_id": 1277,
+    "product_id": 2097,
+    "quantity": 3,
+    "unit_price": 1988.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50651,
+    "order_date": "2026-09-05",
+    "customer_id": 1345,
+    "product_id": 2069,
+    "quantity": 4,
+    "unit_price": 6681.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50654,
+    "order_date": "2025-11-08",
+    "customer_id": 1414,
+    "product_id": 2076,
+    "quantity": 8,
+    "unit_price": 5050.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50657,
+    "order_date": "2025-12-20",
+    "customer_id": 1087,
+    "product_id": 2084,
+    "quantity": 1,
+    "unit_price": 5645.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50658,
+    "order_date": "2025-12-22",
+    "customer_id": 1467,
+    "product_id": 2017,
+    "quantity": 3,
+    "unit_price": 3648.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50660,
+    "order_date": "2025-05-06",
+    "customer_id": 1283,
+    "product_id": 2067,
+    "quantity": 9,
+    "unit_price": 574.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50662,
+    "order_date": "2026-10-24",
+    "customer_id": 1222,
+    "product_id": 2051,
+    "quantity": 1,
+    "unit_price": 1844.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50665,
+    "order_date": "2026-07-01",
+    "customer_id": 1041,
+    "product_id": 2026,
+    "quantity": 6,
+    "unit_price": 6794.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50669,
+    "order_date": "2026-07-16",
+    "customer_id": 1274,
+    "product_id": 2063,
+    "quantity": 4,
+    "unit_price": 3222.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50675,
+    "order_date": "2026-01-10",
+    "customer_id": 1153,
+    "product_id": 2041,
+    "quantity": 8,
+    "unit_price": 3655.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50679,
+    "order_date": "2025-02-08",
+    "customer_id": 1309,
+    "product_id": 2096,
+    "quantity": 2,
+    "unit_price": 3699.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50681,
+    "order_date": "2026-03-16",
+    "customer_id": 1148,
+    "product_id": 2065,
+    "quantity": 4,
+    "unit_price": 1820.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50682,
+    "order_date": "2026-02-21",
+    "customer_id": 1295,
+    "product_id": 2011,
+    "quantity": 3,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50685,
+    "order_date": "2026-03-03",
+    "customer_id": 1479,
+    "product_id": 2069,
+    "quantity": 9,
+    "unit_price": 6681.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50686,
+    "order_date": "2026-06-15",
+    "customer_id": 1428,
+    "product_id": 2097,
+    "quantity": 5,
+    "unit_price": 1988.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50687,
+    "order_date": "2026-07-08",
+    "customer_id": 1265,
+    "product_id": 2047,
+    "quantity": 1,
+    "unit_price": 6046.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50689,
+    "order_date": "2025-05-21",
+    "customer_id": 1185,
+    "product_id": 2098,
+    "quantity": 9,
+    "unit_price": 4805.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50693,
+    "order_date": "2025-07-12",
+    "customer_id": 1116,
+    "product_id": 2077,
+    "quantity": 1,
+    "unit_price": 4667.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50694,
+    "order_date": "2026-03-04",
+    "customer_id": 1359,
+    "product_id": 2059,
+    "quantity": 2,
+    "unit_price": 3874.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50698,
+    "order_date": "2026-10-27",
+    "customer_id": 1197,
+    "product_id": 2087,
+    "quantity": 6,
+    "unit_price": 6373.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50703,
+    "order_date": "2025-09-23",
+    "customer_id": 1485,
+    "product_id": 2008,
+    "quantity": 9,
+    "unit_price": 5100.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50711,
+    "order_date": "2025-11-29",
+    "customer_id": 1015,
+    "product_id": 2015,
+    "quantity": 4,
+    "unit_price": 704.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50713,
+    "order_date": "2025-04-13",
+    "customer_id": 1372,
+    "product_id": 2062,
+    "quantity": 3,
+    "unit_price": 6487.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50715,
+    "order_date": "2026-03-10",
+    "customer_id": 1215,
+    "product_id": 2099,
+    "quantity": 7,
+    "unit_price": 3808.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50716,
+    "order_date": "2025-08-02",
+    "customer_id": 1405,
+    "product_id": 2086,
+    "quantity": 3,
+    "unit_price": 532.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50718,
+    "order_date": "2026-05-01",
+    "customer_id": 1341,
+    "product_id": 2079,
+    "quantity": 10,
+    "unit_price": 255.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50721,
+    "order_date": "2025-07-22",
+    "customer_id": 1260,
+    "product_id": 2039,
+    "quantity": 4,
+    "unit_price": 2224.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50722,
+    "order_date": "2026-03-18",
+    "customer_id": 1480,
+    "product_id": 2077,
+    "quantity": 3,
+    "unit_price": 4667.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50723,
+    "order_date": "2026-03-17",
+    "customer_id": 1302,
+    "product_id": 2098,
+    "quantity": 3,
+    "unit_price": 4805.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50732,
+    "order_date": "2025-04-29",
+    "customer_id": 1378,
+    "product_id": 2006,
+    "quantity": 6,
+    "unit_price": 6342.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50734,
+    "order_date": "2026-03-30",
+    "customer_id": 1305,
+    "product_id": 2016,
+    "quantity": 10,
+    "unit_price": 975.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50736,
+    "order_date": "2026-07-20",
+    "customer_id": 1087,
+    "product_id": 2083,
+    "quantity": 2,
+    "unit_price": 2875.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50741,
+    "order_date": "2025-07-13",
+    "customer_id": 1264,
+    "product_id": 2047,
+    "quantity": 5,
+    "unit_price": 6046.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50742,
+    "order_date": "2026-08-21",
+    "customer_id": 1261,
+    "product_id": 2098,
+    "quantity": 7,
+    "unit_price": 4805.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50743,
+    "order_date": "2026-05-15",
+    "customer_id": 1305,
+    "product_id": 2052,
+    "quantity": 3,
+    "unit_price": 2998.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50749,
+    "order_date": "2026-05-18",
+    "customer_id": 1400,
+    "product_id": 2013,
+    "quantity": 4,
+    "unit_price": 3333.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50751,
+    "order_date": "2025-04-26",
+    "customer_id": 1496,
+    "product_id": 2011,
+    "quantity": 1,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50753,
+    "order_date": "2025-08-30",
+    "customer_id": 1340,
+    "product_id": 2079,
+    "quantity": 1,
+    "unit_price": 255.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50757,
+    "order_date": "2026-05-07",
+    "customer_id": 1190,
+    "product_id": 2057,
+    "quantity": 10,
+    "unit_price": 1709.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50758,
+    "order_date": "2026-05-10",
+    "customer_id": 1419,
+    "product_id": 2093,
+    "quantity": 8,
+    "unit_price": 3217.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50762,
+    "order_date": "2026-01-11",
+    "customer_id": 1025,
+    "product_id": 2037,
+    "quantity": 7,
+    "unit_price": 232.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50763,
+    "order_date": "2025-04-11",
+    "customer_id": 1490,
+    "product_id": 2005,
+    "quantity": 5,
+    "unit_price": 4626.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50765,
+    "order_date": "2026-01-30",
+    "customer_id": 1014,
+    "product_id": 2026,
+    "quantity": 10,
+    "unit_price": 6794.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50768,
+    "order_date": "2026-08-30",
+    "customer_id": 1083,
+    "product_id": 2003,
+    "quantity": 10,
+    "unit_price": 6896.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50773,
+    "order_date": "2025-09-27",
+    "customer_id": 1304,
+    "product_id": 2047,
+    "quantity": 9,
+    "unit_price": 6046.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50774,
+    "order_date": "2025-08-18",
+    "customer_id": 1115,
+    "product_id": 2092,
+    "quantity": 2,
+    "unit_price": 6035.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50775,
+    "order_date": "2026-04-11",
+    "customer_id": 1357,
+    "product_id": 2018,
+    "quantity": 3,
+    "unit_price": 5180.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50776,
+    "order_date": "2025-10-01",
+    "customer_id": 1297,
+    "product_id": 2029,
+    "quantity": 10,
+    "unit_price": 1247.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50778,
+    "order_date": "2025-10-22",
+    "customer_id": 1078,
+    "product_id": 2023,
+    "quantity": 2,
+    "unit_price": 6738.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50779,
+    "order_date": "2025-06-22",
+    "customer_id": 1116,
+    "product_id": 2083,
+    "quantity": 2,
+    "unit_price": 2875.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50781,
+    "order_date": "2026-07-08",
+    "customer_id": 1171,
+    "product_id": 2041,
+    "quantity": 1,
+    "unit_price": 3655.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50790,
+    "order_date": "2025-01-14",
+    "customer_id": 1166,
+    "product_id": 2053,
+    "quantity": 4,
+    "unit_price": 703.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50791,
+    "order_date": "2026-08-17",
+    "customer_id": 1327,
+    "product_id": 2047,
+    "quantity": 6,
+    "unit_price": 6046.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50795,
+    "order_date": "2025-04-19",
+    "customer_id": 1488,
+    "product_id": 2058,
+    "quantity": 10,
+    "unit_price": 3977.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50796,
+    "order_date": "2026-06-05",
+    "customer_id": 1499,
+    "product_id": 2010,
+    "quantity": 6,
+    "unit_price": 6749.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50798,
+    "order_date": "2026-07-30",
+    "customer_id": 1058,
+    "product_id": 2027,
+    "quantity": 8,
+    "unit_price": 929.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50804,
+    "order_date": "2025-03-28",
+    "customer_id": 1277,
+    "product_id": 2055,
+    "quantity": 7,
+    "unit_price": 4618.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50807,
+    "order_date": "2026-05-28",
+    "customer_id": 1074,
+    "product_id": 2078,
+    "quantity": 6,
+    "unit_price": 5461.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50808,
+    "order_date": "2025-04-03",
+    "customer_id": 1260,
+    "product_id": 2023,
+    "quantity": 8,
+    "unit_price": 6738.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50809,
+    "order_date": "2025-07-07",
+    "customer_id": 1141,
+    "product_id": 2027,
+    "quantity": 3,
+    "unit_price": 929.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50817,
+    "order_date": "2026-10-05",
+    "customer_id": 1256,
+    "product_id": 2024,
+    "quantity": 5,
+    "unit_price": 4647.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50819,
+    "order_date": "2026-01-01",
+    "customer_id": 1215,
+    "product_id": 2011,
+    "quantity": 10,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50822,
+    "order_date": "2026-09-30",
+    "customer_id": 1356,
+    "product_id": 2064,
+    "quantity": 4,
+    "unit_price": 5793.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50824,
+    "order_date": "2026-02-13",
+    "customer_id": 1252,
+    "product_id": 2041,
+    "quantity": 3,
+    "unit_price": 3655.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50827,
+    "order_date": "2025-07-25",
+    "customer_id": 1445,
+    "product_id": 2093,
+    "quantity": 2,
+    "unit_price": 3217.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50829,
+    "order_date": "2025-02-12",
+    "customer_id": 1147,
+    "product_id": 2083,
+    "quantity": 6,
+    "unit_price": 2875.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50832,
+    "order_date": "2026-10-16",
+    "customer_id": 1407,
+    "product_id": 2088,
+    "quantity": 4,
+    "unit_price": 1794.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50836,
+    "order_date": "2026-04-04",
+    "customer_id": 1242,
+    "product_id": 2023,
+    "quantity": 5,
+    "unit_price": 6738.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50838,
+    "order_date": "2025-01-16",
+    "customer_id": 1419,
+    "product_id": 2029,
+    "quantity": 7,
+    "unit_price": 1247.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50839,
+    "order_date": "2025-12-27",
+    "customer_id": 1113,
+    "product_id": 2060,
+    "quantity": 2,
+    "unit_price": 5654.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50840,
+    "order_date": "2025-09-25",
+    "customer_id": 1154,
+    "product_id": 2014,
+    "quantity": 8,
+    "unit_price": 6094.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50843,
+    "order_date": "2026-10-06",
+    "customer_id": 1500,
+    "product_id": 2008,
+    "quantity": 8,
+    "unit_price": 5100.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50847,
+    "order_date": "2025-04-29",
+    "customer_id": 1445,
+    "product_id": 2003,
+    "quantity": 6,
+    "unit_price": 6896.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50849,
+    "order_date": "2026-07-21",
+    "customer_id": 1141,
+    "product_id": 2011,
+    "quantity": 5,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50851,
+    "order_date": "2025-08-08",
+    "customer_id": 1300,
+    "product_id": 2013,
+    "quantity": 3,
+    "unit_price": 3333.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50856,
+    "order_date": "2025-11-24",
+    "customer_id": 1129,
+    "product_id": 2036,
+    "quantity": 3,
+    "unit_price": 2556.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50862,
+    "order_date": "2025-06-13",
+    "customer_id": 1383,
+    "product_id": 2020,
+    "quantity": 6,
+    "unit_price": 3192.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50867,
+    "order_date": "2025-07-31",
+    "customer_id": 1295,
+    "product_id": 2067,
+    "quantity": 4,
+    "unit_price": 574.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50875,
+    "order_date": "2025-06-05",
+    "customer_id": 1058,
+    "product_id": 2011,
+    "quantity": 3,
+    "unit_price": 4438.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50876,
+    "order_date": "2026-05-26",
+    "customer_id": 1243,
+    "product_id": 2025,
+    "quantity": 5,
+    "unit_price": 3034.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50877,
+    "order_date": "2025-03-12",
+    "customer_id": 1373,
+    "product_id": 2086,
+    "quantity": 6,
+    "unit_price": 532.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50879,
+    "order_date": "2026-02-23",
+    "customer_id": 1195,
+    "product_id": 2004,
+    "quantity": 10,
+    "unit_price": 5377.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50880,
+    "order_date": "2025-11-02",
+    "customer_id": 1147,
+    "product_id": 2073,
+    "quantity": 7,
+    "unit_price": 6534.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50882,
+    "order_date": "2025-06-10",
+    "customer_id": 1402,
+    "product_id": 2007,
+    "quantity": 6,
+    "unit_price": 3702.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50888,
+    "order_date": "2025-06-22",
+    "customer_id": 1044,
+    "product_id": 2061,
+    "quantity": 5,
+    "unit_price": 2009.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50889,
+    "order_date": "2025-11-05",
+    "customer_id": 1131,
+    "product_id": 2018,
+    "quantity": 3,
+    "unit_price": 5180.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Mobile App",
+      "payment_status": "Paid"
+    }
+  },
+  {
+    "order_id": 50897,
+    "order_date": "2025-07-14",
+    "customer_id": 1156,
+    "product_id": 2003,
+    "quantity": 7,
+    "unit_price": 6896.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Pending"
+    }
+  },
+  {
+    "order_id": 50900,
+    "order_date": "2025-04-23",
+    "customer_id": 1220,
+    "product_id": 2014,
+    "quantity": 5,
+    "unit_price": 6094.0,
+    "channel": "Online",
+    "platform_details": {
+      "platform": "Website",
+      "payment_status": "Paid"
+    }
+  }
+]
