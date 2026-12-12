@@ -1,0 +1,28 @@
+Test,Result,Time_ms,Details
+total_records,PASS,0.015100000382517464,Expected result verified
+total_orders,PASS,0.0014999986888142303,Expected result verified
+total_units,PASS,0.0010000003385357559,Expected result verified
+total_revenue,PASS,0.0006999998731771484,Expected result verified
+total_profit,PASS,0.0005000001692678779,Expected result verified
+profit_margin,PASS,0.0008999995770864189,Expected result verified
+average_order_value,PASS,0.0005000001692678779,Expected result verified
+Row-level revenue,PASS,0.06549999852722976,Expected result verified
+Row-level gross profit,PASS,0.029099999665049836,Expected result verified
+Displayed profit margin,PASS,0.0005999991117278114,Expected result verified
+Top product identification,PASS,0.0037999998312443495,Expected result verified
+Best sales channel,PASS,0.002200000380980782,Expected result verified
+Top product category,PASS,0.0012000000424450263,Expected result verified
+Profitability insight,PASS,0.0011000010999850929,Expected result verified
+Unique low-stock product insight,PASS,0.0011000010999850929,Expected result verified
+Total stock without double counting,FAIL,0.010099998689838685,"Expected 65, obtained 125"
+Low stock transaction record count,PASS,0.0013999997463542968,Expected result verified
+Numeric strings,PASS,12.223600000652368,Expected result verified
+Zero revenue handling,PASS,10.394799999630777,Expected result verified
+Negative profitability,PASS,10.175900000831462,Expected result verified
+Returned transactions,PASS,10.375100000601378,Expected result verified
+Missing order identifier fallback,PASS,10.942599999907543,Expected result verified
+Missing cost column,FAIL,9.944800000084797,Unknown profit displayed as 0.00
+Missing price column,FAIL,8.882199999789009,Unknown revenue displayed as 0.00
+Missing individual cost values,FAIL,13.038900000537978,Incomplete profit displayed as 820.00
+Filtered dataset KPI recalculation,PASS,12.191499999971711,Expected result verified
+Single transaction,PASS,9.833299998717848,Expected result verified

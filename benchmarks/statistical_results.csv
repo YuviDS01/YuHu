@@ -1,0 +1,30 @@
+Test,Result,Time_ms,Details
+Dataset dimensions,PASS,21.111699999892153,Expected result verified
+Missing value count,PASS,5.894100000659819,Expected result verified
+No missing values,PASS,1.9502000013744691,Expected result verified
+Duplicate detection,PASS,4.6624999995401595,Expected result verified
+No duplicate rows,PASS,1.2275999997655163,Expected result verified
+Mean and median,PASS,2.066900000500027,Expected result verified
+Negative financial values,PASS,2.70009999985632,Expected result verified
+Missing numeric values,PASS,3.741000000445638,Expected result verified
+Single IQR outlier,PASS,2.815900001223781,Expected result verified
+Two IQR outliers,PASS,2.7649000003293622,Expected result verified
+Positive Pearson correlation,PASS,2.945500000350876,Expected result verified
+Negative Pearson correlation,PASS,2.8650000003835885,Expected result verified
+Zero Pearson correlation,PASS,4.684399998950539,Expected result verified
+Strongest correlation pair,PASS,4.731200000605895,Expected result verified
+Most frequent category,PASS,2.5275000007241033,Expected result verified
+Native date range,PASS,3.9811999995436054,Expected result verified
+String date range,FAIL,3.795399999944493,"Expected '2026-03-01'; output: The dataset contains **3 records** and **1 columns**.
+No missing cells were detected in the uploaded dataset.
+No fully duplicated rows were detected.
+In `order_date`, **2026-01-01** is the most frequent category (1 records)."
+Business measure selection,PASS,0.01049999991664663,Expected result verified
+Identifier exclusion,FAIL,0.003600000127335079,Identifier selected over revenue
+No numeric columns,PASS,0.0006999998731771484,Expected result verified
+Constant values,PASS,1.416600000084145,Expected result verified
+Empty dataset,PASS,1.5781000001879875,Expected result verified
+Million value formatting,PASS,0.013199998647905886,Expected result verified
+Billion value formatting,PASS,0.0025000008463393897,Expected result verified
+Negative value formatting,PASS,0.002099999619531445,Expected result verified
+Missing value formatting,PASS,0.0017000002117129043,Expected result verified

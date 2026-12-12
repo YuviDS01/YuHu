@@ -1,0 +1,21 @@
+Scenario,Expected Relationship,Detected Relationship,Expected Safe Join,Predicted Safe Join,Result
+Many-to-one,True,True,True,True,PASS
+One-to-one,True,True,True,True,PASS
+Partial matching keys,True,True,True,True,PASS
+Valid subset,True,True,True,True,PASS
+Different capitalization,True,True,True,True,PASS
+Different separators,True,True,True,True,PASS
+Numeric and string keys,True,True,True,True,PASS
+Whitespace in keys,True,True,True,True,PASS
+Null foreign keys,True,True,True,True,PASS
+Different key names,True,False,True,False,FAIL
+Many-to-many,True,True,False,False,PASS
+One-to-many,True,True,False,False,PASS
+Duplicate dimension keys,True,True,False,False,PASS
+Insufficient key coverage,True,True,False,False,PASS
+No shared columns,False,False,False,False,PASS
+Unrelated identifier domains,False,False,False,False,PASS
+Shared descriptive attribute,False,True,False,True,FAIL
+Shared quantity values,False,True,False,True,FAIL
+Coincidental identifier overlap,False,True,False,True,FAIL
+All-null keys,False,False,False,False,PASS

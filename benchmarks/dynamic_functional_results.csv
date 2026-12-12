@@ -1,0 +1,16 @@
+Test,Result,Time_ms,Details
+T01 Standard join,PASS,41.485,All assertions satisfied
+T02 Three-table integration,PASS,49.533,All assertions satisfied
+T03 Mixed key data types,PASS,22.506,All assertions satisfied
+T04 Column name normalization,PASS,21.686,All assertions satisfied
+T05 Whitespace normalization,PASS,22.915,All assertions satisfied
+T06 Duplicate dimension keys,PASS,10.717,All assertions satisfied
+T07 Unrelated datasets,PASS,2.943,All assertions satisfied
+T08 Partial key coverage,PASS,24.819,All assertions satisfied
+T09 Null foreign keys,PASS,26.123,All assertions satisfied
+T10 Redundant attributes,PASS,33.375,All assertions satisfied
+T11 Conflicting attributes,PASS,30.275,All assertions satisfied
+T12 Chained relationships,PASS,40.693,All assertions satisfied
+T13 Misleading shared attributes,FAIL,22.955,Measure column incorrectly used as join key
+T14 Multiple null foreign keys,FAIL,23.775,'name'
+T15 Empty input,PASS,0.017,All assertions satisfied

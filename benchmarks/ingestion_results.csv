@@ -1,0 +1,25 @@
+Test,Loaded,Result,Time_ms,Details
+Standard CSV,True,PASS,3.1797999999980675,All source values preserved
+Semicolon CSV,True,FAIL,1.1092999993707053,"DataFrame are different
+
+DataFrame shape mismatch
+[left]:  (5, 1)
+[right]: (5, 3)"
+Tab-separated CSV,True,FAIL,1.0111999999935506,"DataFrame are different
+
+DataFrame shape mismatch
+[left]:  (5, 1)
+[right]: (5, 3)"
+Uppercase extension,True,PASS,1.8185999997513136,All source values preserved
+UTF-8 BOM CSV,True,PASS,1.8282000000908738,All source values preserved
+Modern Excel XLSX,True,PASS,8.313899999848218,All source values preserved
+Legacy Excel XLS,True,PASS,18.118300000423915,All source values preserved
+JSON records,True,PASS,1.2388999984978,All source values preserved
+JSON dictionary of arrays,True,FAIL,0.46469999870168976,"DataFrame are different
+
+DataFrame shape mismatch
+[left]:  (1, 3)
+[right]: (5, 3)"
+JSON single record,True,PASS,1.0302999999112217,All source values preserved
+Nested JSON normalization,True,PASS,0.8794000004854752,All source values preserved
+CSV missing value preservation,True,PASS,1.3538999992306344,All source values preserved
